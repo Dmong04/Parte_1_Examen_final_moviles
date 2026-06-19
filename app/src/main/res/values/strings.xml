@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Países con Fragments</string>
+    <string name="title_list">Lista de Países</string>
+    <string name="title_detail">Detalle del País</string>
+    <string name="label_capital">Capital:</string>
+    <string name="label_language">Idioma:</string>
+    <string name="label_population">Población:</string>
+</resources>
